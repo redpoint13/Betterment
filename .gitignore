@@ -217,3 +217,10 @@ __marimo__/
 
 *.pdf
 *.csv
+*.ini
+*.json
+*.yaml
+*.yml
+*.db
+*.sqlite
+*.log
